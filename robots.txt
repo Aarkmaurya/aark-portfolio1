@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aarkmaurya.github.io/aark-portfolio1/sitemap.xml
